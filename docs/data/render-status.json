@@ -1,6 +1,6 @@
 {
-  "last_ping": "2026-12-23T02:49:30Z",
-  "http_status": 200,
+  "last_ping": "2026-12-23T09:12:52Z",
+  "http_status": 429,
   "project": "Track2Link Backend (Render)",
-  "status": "alive"
+  "status": "unreachable"
 }
